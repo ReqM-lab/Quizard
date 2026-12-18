@@ -15,3 +15,17 @@ A two-player quiz racing game made in Java (Swing). Both players share one keybo
 ## Controls
 - Player 1: A S D F
 - Player 2: H J K L
+
+## FIles and work seperations
+File                            Jobs                                        Owner
+_______________________________________________________________________________________
+Main.java                       Only start game                             Together
+Question.java                   Questions vars and call functions           Together
+Player.java                     PLayer and Score var and functions          Together
+GameFrame.java                  The window and switching screen             B
+menuPanel.java                  Main menu                                   B
+editorPanel.java                Creating and editing questions              B
+resultPanel.java                Winner Screen                               B
+gamePanel.java                  Quiz, timers, key binds,...                 A
+QuestionStorage.java            Loading and saving to files                 C
+DriveService.java               Google drive upload and download            C
