@@ -6,7 +6,7 @@ public class GamePanel {
 
     public static void main(String[]args){
         JFrame frame = new JFrame("Quizard");
-        frame.setSize(400, 400);
+        frame.setSize(400, 500);
         frame.setLayout(null);
 
         
