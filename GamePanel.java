@@ -1,16 +1,8 @@
 import javax.swing.*;
+import java.awt.*;
 import java.awt.event.ActionEvent;
-import java.awt.event.ActionListener;
+import java.util.ArrayList;
 
-public class GamePanel {
+public class GamePanel extends JFrame{
 
-    public static void main(String[]args){
-        JFrame frame = new JFrame("Quizard");
-        frame.setSize(400, 400);
-        frame.setLayout(null);
-
-        
-    
-        frame.setVisible(true);
-    }
 }
